@@ -1,0 +1,46 @@
+=== СИСТЕМА УПРАВЛЕНИЯ ПЕРСОНАЛЬНЫМИ ФИНАНСАМИ ===
+
+СОСТОЯНИЕ СЧЕТОВ:
+Счет: Kreditka_Sber (kreditnaya) | Баланс: 5500
+Счет: Nalichnye (koshelek) | Баланс: 2000
+Счет: Osnovnaya_karta (debetovaya) | Баланс: 36000
+
+--- Отчет за период: den ---
+Категория 'Produkty': 1500
+Категория 'Transport': 500
+Итого затрат: 2000
+--- Отчет за период: nedelya ---
+Категория 'Odejda': 4500
+Категория 'Produkty': 1500
+Категория 'Razvlecheniya': 3000
+Категория 'Transport': 500
+Итого затрат: 9500
+--- Отчет за период: mesyac ---
+Категория 'Kommunalka': 12000
+Категория 'Odejda': 4500
+Категория 'Produkty': 1500
+Категория 'Razvlecheniya': 3000
+Категория 'Transport': 500
+Итого затрат: 21500
+
+--- РЕЙТИНГИ ---
+
+Период: nedelya
+  ТОП-3 затрат:
+    1. 4500 (Odejda)
+    2. 3000 (Razvlecheniya)
+    3. 1500 (Produkty)
+  ТОП-3 категорий:
+    1. Категория 'Odejda': 4500
+    2. Категория 'Razvlecheniya': 3000
+    3. Категория 'Produkty': 1500
+
+Период: mesyac
+  ТОП-3 затрат:
+    1. 12000 (Kommunalka)
+    2. 4500 (Odejda)
+    3. 3000 (Razvlecheniya)
+  ТОП-3 категорий:
+    1. Категория 'Kommunalka': 12000
+    2. Категория 'Odejda': 4500
+    3. Категория 'Razvlecheniya': 3000
